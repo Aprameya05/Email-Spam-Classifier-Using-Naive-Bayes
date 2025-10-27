@@ -1,0 +1,162 @@
+--- OUTPUT FROM: NaiveBayes.py ---
+<Compressed Sparse Row sparse matrix of dtype 'int64'
+	with 265668 stored elements and shape (1401, 53476)>
+  Coords	Values
+  (0, 16635)	1
+  (0, 23912)	5
+  (0, 37469)	1
+  (0, 48386)	1
+  (0, 17270)	1
+  (0, 45439)	1
+  (0, 18334)	1
+  (0, 23057)	2
+  (0, 30980)	2
+  (0, 14133)	2
+  (0, 2686)	28
+  (0, 44605)	1
+  (0, 12827)	1
+  (0, 2876)	1
+  (0, 812)	1
+  (0, 23920)	2
+  (0, 18685)	1
+  (0, 2790)	1
+  (0, 51425)	1
+  (0, 31848)	1
+  (0, 0)	1
+  (0, 1781)	1
+  (0, 595)	1
+  (0, 32368)	1
+  (0, 2805)	1
+  :	:
+  (1400, 39184)	2
+  (1400, 49854)	1
+  (1400, 11163)	1
+  (1400, 36604)	2
+  (1400, 43720)	2
+  (1400, 43011)	1
+  (1400, 43726)	1
+  (1400, 15438)	1
+  (1400, 16221)	1
+  (1400, 21420)	1
+  (1400, 37062)	3
+  (1400, 37075)	1
+  (1400, 16220)	1
+  (1400, 22430)	1
+  (1400, 16223)	1
+  (1400, 16320)	1
+  (1400, 10699)	2
+  (1400, 16096)	1
+  (1400, 21748)	1
+  (1400, 36564)	1
+  (1400, 6438)	1
+  (1400, 2217)	1
+  (1400, 20791)	1
+  (1400, 39056)	1
+  (1400, 25495)	2
+<Compressed Sparse Row sparse matrix of dtype 'int64'
+	with 11 stored elements and shape (2, 53476)>
+  Coords	Values
+  (0, 20756)	1
+  (0, 33198)	1
+  (0, 47753)	1
+  (1, 6994)	1
+  (1, 11068)	1
+  (1, 21355)	1
+  (1, 22042)	1
+  (1, 23340)	1
+  (1, 23788)	1
+  (1, 33869)	1
+  (1, 45177)	1
+['spam' 'ham']
+
+
+--- OUTPUT FROM: SpamClassifier.py ---
+                                                                                              message class
+C:\Users\Aprameya\OneDrive\Desktop\Email-Spam-C...  \n\nIt wasn't gloating, it was one for the hor...   ham
+C:\Users\Aprameya\OneDrive\Desktop\Email-Spam-C...  \n\n----- Original Message ----- \n\nFrom: "Jo...   ham
+C:\Users\Aprameya\OneDrive\Desktop\Email-Spam-C...  John Hall wrote:\n\n\n\n>It wasn't gloating, i...   ham
+C:\Users\Aprameya\OneDrive\Desktop\Email-Spam-C...  see my first line: I READ THE LINKS.  brickbat...   ham
+C:\Users\Aprameya\OneDrive\Desktop\Email-Spam-C...  \n\nHi,\n\n\n\nI think you need to give us a l...   ham
+<Compressed Sparse Row sparse matrix of dtype 'int64'
+	with 265668 stored elements and shape (1401, 53476)>
+  Coords	Values
+  (0, 16635)	1
+  (0, 23912)	5
+  (0, 37469)	1
+  (0, 48386)	1
+  (0, 17270)	1
+  (0, 45439)	1
+  (0, 18334)	1
+  (0, 23057)	2
+  (0, 30980)	2
+  (0, 14133)	2
+  (0, 2686)	28
+  (0, 44605)	1
+  (0, 12827)	1
+  (0, 2876)	1
+  (0, 812)	1
+  (0, 23920)	2
+  (0, 18685)	1
+  (0, 2790)	1
+  (0, 51425)	1
+  (0, 31848)	1
+  (0, 0)	1
+  (0, 1781)	1
+  (0, 595)	1
+  (0, 32368)	1
+  (0, 2805)	1
+  :	:
+  (1400, 39184)	2
+  (1400, 49854)	1
+  (1400, 11163)	1
+  (1400, 36604)	2
+  (1400, 43720)	2
+  (1400, 43011)	1
+  (1400, 43726)	1
+  (1400, 15438)	1
+  (1400, 16221)	1
+  (1400, 21420)	1
+  (1400, 37062)	3
+  (1400, 37075)	1
+  (1400, 16220)	1
+  (1400, 22430)	1
+  (1400, 16223)	1
+  (1400, 16320)	1
+  (1400, 10699)	2
+  (1400, 16096)	1
+  (1400, 21748)	1
+  (1400, 36564)	1
+  (1400, 6438)	1
+  (1400, 2217)	1
+  (1400, 20791)	1
+  (1400, 39056)	1
+  (1400, 25495)	2
+['spam' 'spam' 'spam' ... 'ham' 'ham' 'ham']
+MultinomialNB()
+<Compressed Sparse Row sparse matrix of dtype 'int64'
+	with 17 stored elements and shape (3, 53476)>
+  Coords	Values
+  (0, 12204)	1
+  (0, 23257)	1
+  (0, 26099)	1
+  (0, 27043)	1
+  (0, 30784)	1
+  (0, 41457)	1
+  (0, 44788)	1
+  (0, 51389)	1
+  (1, 11252)	1
+  (1, 20756)	1
+  (1, 47753)	1
+  (2, 21634)	1
+  (2, 33898)	1
+  (2, 36335)	1
+  (2, 39554)	1
+  (2, 44788)	1
+  (2, 45122)	1
+['ham' 'spam' 'spam']
+
+
+--- OUTPUT FROM: GaussianNB.py ---
+[20 10]
+
+

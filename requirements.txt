@@ -1,0 +1,6 @@
+pandas==2.3.3
+numpy==2.3.4
+scikit-learn==1.7.2
+# Optional: pin versions for repeatability
+# python-dateutil>=2.8.2
+# tzdata>=2022.7
